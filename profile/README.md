@@ -13,7 +13,7 @@
 
 **Smarter is an enterprise-class platform for designing and managing AI resources. Think of Smarter as the 'Redhat Linux' of generative AI.**
 
-Info: [Kent Fuka](mailto:kent@querium.com)
+Info: [Lawrence McDaniel](https://lawrencemcdaniel.com/contact)
 
 Smarter gives prompt engineering teams an intuitive workbench approach to designing, prototyping, testing, deploying and managing powerful AI resources for common corporate use cases including customer sales support, vendor/supplier management, human resources, and more. Smarter is compatible with a wide variety of front end tools for technology ecosystems including NPM, Wordpress, Squarespace, Drupal, Office 365, Sharepoint, .Net, Netsuite, salesforce.com, and SAP. It is developed to support prompt engineering teams working in large organizations. Accordindly, Smarter provides common enterprise features such as security, accounting cost codes, and audit capabilities.
 
